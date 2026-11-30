@@ -105,6 +105,19 @@ The South Indian <title xml:lang="sa">Kāmikāgama</title> (46.7–9; ca. 12th c
 <q xml:lang="ta">… matuvum pālum / ālaiyil pākum pōla …</q> 
 <q xml:lang="en">… like honey, milk, and the molasses in the <hi>press-house … </hi></q>
 </cit>
+<cit>
+<ref target=" https://archive.org/details/kmm-0708-seevaga-sinthamani-1922/page/௨௪/mode/1up ">
+<title xml:lang="ta">Cīvakacintāmaṇi</title>,  verse 60, lines 1–4</ref> 
+<q xml:lang="ta">karumpu kaṇ uṭaippavar ālai tōṟ’ elām / virumpi vant’ aṭaintavar paruki viñciya / tiruntu cāṟ’ aṭuvuḻip piṟanta tīm pukai/ parantu viṇ pukutaliṉ paruti cēntat’-ē</q><q xml:lang="en">The disk [of the Sun] became reddened because the sweet smoke, born while the excessive and perfect juice was being cooked, having spread, entered the sky — 
+after those who took refuge, having eagerly come to each and every <hi>press-house</hi> of those who beat the joints of the sugarcane, had drunk [their fill].
+</q>
+</cit>
+<cit>
+<ref target="https://archive.org/details/kmm-0708-seevaga-sinthamani-1922/page/471/mode/2up">
+<title xml:lang="ta">Cīvakacintāmaṇi</title>,  verse 1613, line 4</ref> 
+<q xml:lang="ta">ālaik karumpiṉ akanāṭ' aṇaintāṉ</q><q xml:lang="en">he approached the interior of the territory with sugarcane [meant for] the <hi>press-house</hi>.
+</q>
+</cit>
 <cit source="https://uhh-tamilex.github.io/NalayiratTivviyapPirapantam/PaLTM2.9.5.xml?id=PaLTM2.9.5&amp;w=28,33">
     <q xml:lang="ta"><w>ālai<c type="geminated">k</c></w> <w>karump<c type="elided">u</c></w> <w>iṉ</w> <w>moḻi</w> <w><c type="glide">y</c>aṉaiya</w> <w>yacōtai</w></q>
   <q xml:lang="en">Yacōtai with sweet speech like sugarcane for <hi>the press-house</hi></q>
@@ -211,7 +224,9 @@ cāṟu pāy ōtai ….</q>
 <q xml:lang="ta">kār karumpiṉ kamaḻ ālai [...] — paciya karumpiṉ kamaḻum pākai aṭukiṉṟa koṭṭil [...]</q>
 <q xml:lang="en"><foreign xml:lang="ta">kār karumpiṉ kamaḻ ālai</foreign> — the shed fragrant with the fresh sugarcane, where molasses (<foreign xml:lang="ta">pāku</foreign>) was being boiled.</q></cit><cit type="commentary"><ref target="https://archive.org/details/cilappatikaram/page/277/mode/1up"><persName xml:lang="ta">Aṭiyārkkunallār</persName> ad <expan ref="#Cila"/> 10, line 151</ref>
 <q xml:lang="ta">... ālaiyiṟ pāku kāykiṉṟa pukaiyāṟ parakkappaṭṭu iruṭciyaiyuṭaiya mukil tavaḻnta malaipōlat tōṉṟum paḻaviṟalūrkaḷum eṉka.</q>
-<q xml:lang="en">Let [it] be said [that there are] also ancient, victorious towns which appear like mountains over which dark clouds have crept, being covered by the smoke in which molasses (<foreign xml:lang="ta">pāku</foreign>) is boiled in the sheds (<foreign xml:lang="ta">ālai</foreign>) ... . </q></cit></entry>
+<q xml:lang="en">Let [it] be said [that there are] also ancient, victorious towns which appear like mountains over which dark clouds have crept, being covered by the smoke in which molasses (<foreign xml:lang="ta">pāku</foreign>) is boiled in the sheds (<foreign xml:lang="ta">ālai</foreign>) ... . </q></cit><cit type="commentary"><ref target=" https://archive.org/details/kmm-0708-seevaga-sinthamani-1922/page/471/mode/2up"><expan ref="#Nacc"/> ad <title xml:lang="ta">Cīvakacintāmaṇi</title>,  verse 1613, line 4</ref>
+<q xml:lang="ta"> ālaik karumpiṉ akanāṭu aṇaintāṉ — ālaikaḷil karumpu piḻiyum marutanāṭṭai aṭaintāṉ </q>
+<q xml:lang="en"> ālaik karumpiṉ akanāṭu aṇaintāṉ — he approached the <foreign xml:lang="ta">marutam</foreign> country, where sugarcane is pressed in the <hi>press-houses</hi>.</q></cit></entry>
       <listBibl>
         <bibl><persName xml:lang="sa">Achyuta Poduval, K.</persName>, ed., with <persName xml:lang="sa">C. K. Raman Nambiar</persName>. 1959.
           <title xml:lang="sa">Raghuvaṃśaḥ mahākaviśrīkālidāsapraṇītaḥ, śrīmadaruṇagirināthaviracitayā Prakāśikayā śrīnārāyaṇapaṇḍitakṛtayā Padārthadīpikayā ca samanvitaḥ. Sargāḥ 13–19.</title> Śrīravivarmasaṃskṛtagranthāvalī 3.
